@@ -1,0 +1,131 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.empty-blog{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.navbar-text{
+    font-size: 30px;
+}
+.navbar-container {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    background-color: #B6AE9F;
+    padding: 15px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.navbar-pills{
+    padding: 10px 10px;
+    border-radius: 25px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    background-color: #DEDED1;
+}
+
+#core-body{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 10px;
+    background-color: #C5C7BC;
+    flex: 1;
+}
+
+.post-card{
+    display: flex;
+    background-color: #FBF3D1;
+    border-radius: 25px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    padding: 8px;
+    width: 80%;
+}
+
+.post-card-content{
+    flex: 6;
+}
+
+.post-card-button{
+    display: flex;
+    flex-direction: column;
+    align-items:end;
+    padding-right: 25px;
+    gap: 5px;
+    flex: 1;
+}
+
+.post-card-button-param{
+    width: 100px;
+    border-radius: 25px;
+}
+
+.red{
+    background-color: red;
+}
+
+.parent-create-card{
+    flex: 1;
+    background-color: goldenrod;
+    padding: 30px;
+}
+
+.create-card{
+    background-color: darkcyan;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px 20px;
+}
+
+h2{
+    text-align: center;
+}
+
+input {
+    box-shadow: inset 2px 2px 8px rgba(0, 0, 0, 0.2);
+    padding: 5px;
+    width: 99%;
+    font-size: 17px;
+}
+
+textarea{
+    /* min-width: 99%;
+    min-height: 200px; */
+    width: 99%;
+    height: 200px;
+    padding: 5px;
+    font-size: 17px;
+}
+
+.button-wrapper{
+    text-align: center;
+}
+
+button{
+    background-color: #008CBA; 
+    color: white; 
+    padding: 10px 20px; 
+    border: 2px thin black; 
+    cursor: pointer; 
+    border-radius: 5px;
+}
+
+footer{
+    background-color: #DEDED1;
+    text-align: center;
+    padding: 20px;
+}

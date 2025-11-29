@@ -1,0 +1,28 @@
+<%- include("partials/header.ejs") %>
+
+
+
+
+<div class="parent-create-card">
+    <div class="create-card">
+        <h2>Edit Blog</h2>
+        <form action="/save" method="post">
+          <input type="hidden" name="id" value="<%= locals.id %>">
+          <label for="title"><h3>Title</h3></label>
+          <input type="text" id="title" name="title" value="<%= locals.title %>"><br>
+          <label for="content"><h3>Content</h3></label>
+          <textarea id="content" name="content"><%= locals.content %></textarea><br><br>
+          <div class="button-wrapper">
+            <button type="submit" value="save"> Save </button>
+          </div>
+        </form>
+    </div>
+</div>
+
+
+
+
+
+
+
+<%- include("partials/footer.ejs") %>

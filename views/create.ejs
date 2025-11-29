@@ -1,0 +1,47 @@
+<%- include("partials/header.ejs") %>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="parent-create-card">
+    <div class="create-card">
+        <h2>Create Blog</h2>
+        <form action="/submit" method="post">
+          <label for="title"><h3>Title</h3></label>
+          <input type="text" id="title" name="title"><br>
+          <label for="content"><h3>Content</h3></label>
+          <textarea id="content" name="content"></textarea><br><br>
+          <div class="button-wrapper">
+            <button type="submit" value="Publish"> Publish </button>
+          </div>
+        </form>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<%- include("partials/footer.ejs") %>

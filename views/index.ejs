@@ -1,0 +1,50 @@
+<%- include("partials/header.ejs") %>
+
+
+
+<% if (locals.arr && locals.arr.length > 0) { %>
+    <div id="core-body">
+    <% for (let i = 0; i < arr.length; i++) { %>
+        
+        
+            <div class="post-card">
+                <div class="post-card-content">
+                    <h3><%= arr[i].title %></h3>
+                    <p><%= arr[i].content %></p>
+                </div>
+                <div class="post-card-button">
+                    <div>
+                        <form action="/view" method="post">
+                            <button class="post-card-button-param" name="button" value="<%=i%>">View</button>
+                        </form>
+                    </div>
+                    <div>
+                        <form action="/edit" method="post"> 
+                            <button class="post-card-button-param" name="button" value="<%=i%>">Edit</button>
+                        </form>
+                    </div>
+                    <div>
+                        <form action="/delete" method="post">
+                            <button class="post-card-button-param red" name="button" value="<%=i%>">Delete</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+    <% } %>
+    </div>
+<% } else { %>
+    <div class="empty-blog">
+        <h2> No more blogs</h2>
+    </div>
+<% } %>
+
+
+
+
+
+
+
+
+
+<%- include("partials/footer.ejs") %>
